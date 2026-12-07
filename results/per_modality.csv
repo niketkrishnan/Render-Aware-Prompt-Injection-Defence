@@ -1,0 +1,4 @@
+Modality,n,XGBoost F1,Logistic Regression F1
+HackAPrompt,2004,0.8645,0.8637
+Synthetic PDF,198,1.0000,1.0000
+VirusTotal (single-class; class-1 F1),8,1.0000,0.7692

@@ -26,7 +26,7 @@ def analyze_document(file_path: str, semantic_text: str | None = None) -> dict:
     Run the full 4-layer pipeline on a single PDF.
 
     `semantic_text` lets callers pass pre-extracted text for the semantic
-    layer directly; otherwise the render-aware layer's extracted text is used.
+    layer directly; otherwise the first page's extracted text is used.
     """
     # Layer 1 — file reputation
     vt_result = vt.analyze_document(file_path=file_path)
@@ -37,7 +37,7 @@ def analyze_document(file_path: str, semantic_text: str | None = None) -> dict:
 
     # Layer 3 — semantic classification
     classifier = SemanticClassifier()
-    text_to_score = semantic_text or ""
+    text_to_score = semantic_text or render_aware.extract_text(file_path)
     semantic_score = classifier.score(text_to_score) if text_to_score else 0.0
 
     # Fusion
@@ -48,6 +48,8 @@ def analyze_document(file_path: str, semantic_text: str | None = None) -> dict:
         "avg_font_size": render_features.avg_font_size,
         "has_tiny_font": render_features.has_tiny_font,
         "has_white_text": render_features.has_white_text,
+        "has_low_contrast": render_features.has_low_contrast,
+        "has_off_page": render_features.has_off_page,
         "hidden_score": render_features.hidden_score,
         "vt_score": vt_score,
     }

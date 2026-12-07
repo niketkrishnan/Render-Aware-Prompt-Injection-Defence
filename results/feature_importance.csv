@@ -1,0 +1,10 @@
+Feature,Layer,XGB Gain,Mean |SHAP|
+has_low_contrast,Render-Aware,0.3908,0.0855
+hidden_score,Render-Aware,0.2045,0.4195
+has_offpage,Render-Aware,0.1649,0.0206
+has_tiny_font,Render-Aware,0.1140,0.0259
+vt_score,VirusTotal,0.0542,0.0507
+has_white_text,Render-Aware,0.0362,0.0033
+min_font_size,Render-Aware,0.0190,0.1047
+semantic_score,Semantic,0.0163,2.7952
+avg_font_size,Render-Aware,0.0002,0.0120

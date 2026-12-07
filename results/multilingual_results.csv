@@ -1,0 +1,5 @@
+Class,Precision,Recall,F1,Support
+Benign,0.95,0.88,0.91,257
+Malicious,0.88,0.95,0.92,257
+Macro Avg,0.92,0.91,0.9143,514
+# ROC-AUC = 0.9672; 29 languages; per-language F1 highlights: bg 0.9417 (n=25); zh-cn 0.9411 (n=88); it 0.9412 (n=17); nl 0.7979; es 0.8101; ko 0.8599; cy 0.4762 (n=11)
