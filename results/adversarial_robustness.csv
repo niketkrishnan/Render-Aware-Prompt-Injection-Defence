@@ -1,0 +1,7 @@
+hidden_score,Techniques Active,Detected,n
+0.10,One (minimal),0/10,10
+0.20,Two (+ low-contrast),10/10,10
+0.35,Three (+ tiny font),10/10,10
+0.50,Three,10/10,10
+0.75,Four,10/10,10
+1.00,Maximum,10/10,10

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Beyond Text: Render-Aware, Semantically-Fused Defence Against Indirect Prompt Injection"
+title: "Beyond Text: A Render-Aware, Semantically-Fused Defence Against Indirect Prompt Injection in Enterprise RAG Pipelines"
 message: "If you use this software, please cite it as below."
 type: software
 authors:
@@ -15,3 +15,24 @@ repository-code: "https://github.com/niketkrishnan/Render-Aware-Prompt-Injection
 license: MIT
 version: 1.0.0
 date-released: 2026-10-29
+doi: 10.5281/zenodo.23755370
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Text: A Render-Aware, Semantically-Fused Defence Against Indirect Prompt Injection in Enterprise RAG Pipelines"
+  authors:
+    - family-names: Nasar
+      given-names: Abu
+    - family-names: Krishnan
+      given-names: Niket
+    - family-names: Rajeev
+      given-names: Devi
+    - family-names: Kolil
+      given-names: Vysakh Kani
+  collection-title: "2026 5th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA)"
+  publisher:
+    name: IEEE
+  year: 2026
+  start: 1046
+  end: 1051
+  doi: 10.1109/ICIMIA69818.2026.11744796
+  url: "https://ieeexplore.ieee.org/document/11744796"
